@@ -1,6 +1,6 @@
 
-local IconsLink = "https://sc-cloud.scriptcenter.online/sc-ui/raw/SC-Icons.lua"
-local SetmeunLink = "https://sc-cloud.scriptcenter.online/sc-ui/raw/SC-Setmeun.lua"
+local IconsLink = "https://raw.githubusercontent.com/scriptcenter-online/UI/refs/heads/main/SC-Icons.lua"
+local SetmeunLink = "https://raw.githubusercontent.com/scriptcenter-online/UI/refs/heads/main/SC-Setmeun.lua"
 
 local function downloadModules(needed)
     local results, pending, workers = {}, 0, {}
